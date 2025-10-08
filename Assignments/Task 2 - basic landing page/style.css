@@ -1,0 +1,59 @@
+@font-face {
+    font-family: bagi;
+    src: url(BagekiLuxuryDemo-Regular.otf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+#main{
+    height: 100%;
+    width: 100%;
+    background-image: url(exhibn.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding-top: 45px;
+}
+
+h1{
+    font-size: 90px;
+    color: blanchedalmond;
+    font-family: bagi;
+    font-weight: lighter;
+    text-shadow: 4px 4px 6px #000;
+}
+
+p{
+    font-size: 25px;
+    font-weight: lighter;
+    color: #ffebcd;
+    text-shadow: 1px 1px 2px #000;
+}
+
+button{
+    font-size: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding: 15px 25px;
+    border-radius: 50px;
+    color: blanchedalmond;
+    background-color: rgba(255, 240, 205, 0.2);
+    border: 1.5px dashed blanchedalmond ;
+    position: absolute;
+    bottom: 2%;
+    transform: translate(-50%, -50%);
+}
+
+button:hover{
+    background-color: rgba(255, 136, 0, 0.79);
+    transform: scale(1.05);
+    transform: translate(-50%, -50%);
+}

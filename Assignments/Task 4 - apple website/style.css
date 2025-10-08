@@ -1,0 +1,167 @@
+@font-face {
+    font-family: thin;
+    src: url(./SF-Pro-Display-Thin.ttf);
+}
+@font-face {
+    font-family: light;
+    src: url(./SF-Pro-Display-Light.ttf);
+}
+@font-face {
+    font-family: regular;
+    src: url(./SF-Pro-Display-Regular.ttf);
+}
+@font-face {
+    font-family: medium;
+    src: url(./SF-Pro-Display-Medium.ttf);
+}
+@font-face {
+    font-family: bold;
+    src: url(./SF-Pro-Display-Bold.ttf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: regular;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+#nav{
+    height: 43px;
+    width: 100%;
+    background-color: rgba(22, 22, 23, 0.900);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    position: fixed;
+}
+
+#nav a{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-size: 12px;
+    font-family: thin;
+    letter-spacing: 1px;
+}
+
+.hero-container{
+    width: 100%;
+}
+
+.hero-one{
+    height: 110vh;
+    width: 100%;
+    background-image: url(./hero1.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 42px;
+}
+.hero-one h1{
+    color: white;
+    font-size: 57px;
+    font-weight: 100;
+    font-family: medium;
+    padding-top: 45px;
+}
+.hero-one h5{
+    color: white;
+    font-size: 28px;
+    font-weight: 100;
+}
+
+.hero-two{
+    height: 100vh;
+    width: 100%;
+    background-image: url(./hero2.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 42px;
+}
+.hero-two h1{
+    color: rgb(0, 0, 0);
+    font-size: 57px;
+    font-weight: 100;
+    font-family: medium;
+}
+.hero-two h5{
+    color: rgb(0, 0, 0);
+    font-size: 28px;
+    font-weight: 100;
+}
+
+.hero-three{
+    height: 100vh;
+    width: 100%;
+    background-image: url(./hero3.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 42px;
+}
+.hero-three h1{
+    color: rgb(0, 0, 0);
+    font-size: 57px;
+    font-weight: 100;
+    font-family: medium;
+}
+.hero-three h5{
+    color: rgb(0, 0, 0);
+    font-size: 28px;
+    font-weight: 100;
+}
+
+/* #center{
+    height: 95%;
+    width: 100%;
+    background-image: url(./hero1.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 42px;
+}
+
+#center h1{
+    color: white;
+    font-size: 57px;
+    font-weight: lighter;
+    font-family: bold;
+}
+
+#center h5{
+    color: white;
+    font-size: 28px;
+    font-weight: 100;
+} */
+
+.button-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 18px;
+}
+#firstbutton{
+    color: white;
+    background-color: rgb(35, 107, 214);
+    padding: 11px 23px;
+    border-radius: 50px;
+    border: none;
+    font-size: 18px;
+}
+#secondbutton{
+    color: rgb(35, 107, 214);
+    background-color: transparent;
+    padding: 11px 23px;
+    border-radius: 50px;
+    border: 1.5px solid;
+    border-color: rgb(35, 107, 214);
+    font-size: 18px;
+}
